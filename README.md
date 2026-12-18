@@ -20,15 +20,11 @@ The assignments involved calculating the sum of gaps between elements in an arra
 ## Submission Requirements
 The repository must include:
 - Complete .asm source code for each question
-- PDF of final lab report with:
-  - Code explanations
-  - Execution outputs (screenshots or console logs)
-  - Reflection on system limitations and learning outcomes
 
 ## How to Use This Repository
 - Clone the repository to your local machine.
 - Open any .asm file using Visual Studio.
-- Assemble and run to observe the output. Refer to the report for expected results.
+- Assemble and run to observe the output.
 
 ## Contributors
 - DENNIS AIMIN OON BIN JEFFREY OON
